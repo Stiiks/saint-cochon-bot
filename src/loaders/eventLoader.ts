@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import fileLoader from '../utils/fileLoader.js';
-import { Client } from 'discord.js';
+import type { Client } from 'discord.js';
 import { isEvent } from '../types/event.js';
 
 const __filename = fileURLToPath(import.meta.url);

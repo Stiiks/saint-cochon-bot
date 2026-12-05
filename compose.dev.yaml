@@ -40,6 +40,8 @@ services:
       DISCORD_BOT_TOKEN: ${DISCORD_TOKEN}
       BOT_SECRET: ${BOT_SECRET}
       ALLOWED_ORIGINS: "http://localhost:5173"
+    volumes:
+      - ../saint-cochon-api/drizzle:/app/drizzle
     networks:
       - internal
     depends_on:
