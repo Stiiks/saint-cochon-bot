@@ -12,7 +12,9 @@ export default defineConfig(
             ecmaVersion: 'latest',
         },
         rules: {
+            'arrow-parens': ['error', 'always'],
             'arrow-spacing': ['warn', { before: true, after: true }],
+            '@typescript-eslint/consistent-type-imports': ['error', { fixStyle: 'inline-type-imports' }],
             'brace-style': ['error', 'stroustrup', { allowSingleLine: true }],
             'comma-dangle': ['error', 'always-multiline'],
             'comma-spacing': 'error',
@@ -21,6 +23,7 @@ export default defineConfig(
             'dot-location': ['error', 'property'],
             'handle-callback-err': 'off',
             indent: ['error', 4],
+            'key-spacing': 'error',
             'keyword-spacing': 'error',
             'max-nested-callbacks': ['error', { max: 4 }],
             'max-statements-per-line': ['error', { max: 2 }],

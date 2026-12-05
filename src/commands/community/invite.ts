@@ -1,5 +1,5 @@
 import { SlashCommandBuilder } from 'discord.js';
-import { Command } from '../../types/command.js';
+import type { Command } from '../../types/command.js';
 
 export default {
     data: new SlashCommandBuilder()

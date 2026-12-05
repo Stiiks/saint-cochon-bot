@@ -1,5 +1,5 @@
 import { ChannelType, Events, PermissionsBitField } from 'discord.js';
-import { Event } from '../types/event.js';
+import type { Event } from '../types/event.js';
 import voiceConfig from '../config/voice.js';
 
 export default {
@@ -19,7 +19,7 @@ export default {
         }
 
         // Check if the user has entered a dynamic voice channel
-        const channelConfig = voiceConfig.dynamicVoiceChannels.find(channel => channel.channelId === enteredChannel);
+        const channelConfig = voiceConfig.dynamicVoiceChannels.find((channel) => channel.channelId === enteredChannel);
         if (!channelConfig) return;
 
         const createdChannel = await newState.guild.channels.create({

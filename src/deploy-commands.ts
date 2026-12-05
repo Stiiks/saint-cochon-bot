@@ -1,4 +1,4 @@
-import { REST, RESTPostAPIApplicationCommandsJSONBody, Routes } from 'discord.js';
+import { REST, type RESTPostAPIApplicationCommandsJSONBody, Routes } from 'discord.js';
 import { env } from './config/env.js';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,7 +16,7 @@ const commandFolders = fs.readdirSync(folderPath);
 
 for (const folder of commandFolders) {
     const commandsPath = path.join(folderPath, folder);
-    const commandFiles = fs.readdirSync(commandsPath).filter(file => file.endsWith('.js') || file.endsWith('.ts'));
+    const commandFiles = fs.readdirSync(commandsPath).filter((file) => file.endsWith('.js') || file.endsWith('.ts'));
 
     // Grab the SlashCommandBuilder#toJSON() output of each command's data for deployment
     for (const file of commandFiles) {

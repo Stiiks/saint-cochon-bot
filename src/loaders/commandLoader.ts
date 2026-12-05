@@ -2,7 +2,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import fileLoader from '../utils/fileLoader.js';
 import { isCommand } from '../types/command.js';
-import { Client } from 'discord.js';
+import type { Client } from 'discord.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
